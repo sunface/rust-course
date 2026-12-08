@@ -301,7 +301,7 @@ exclude = ["/ci", "images/", ".*"]
 include = ["/src", "COPYRIGHT", "/examples", "!/examples/big_example"]
 ```
 
-尽管大家可能没有指定 `include` 或 `exclude`，但是任然会有些规则自动被应用，一起来看看。
+尽管大家可能没有指定 `include` 或 `exclude`，但是仍然会有些规则自动被应用，一起来看看。
 
 若 `include` 没有被指定，则以下文件将被排除在外:
 
