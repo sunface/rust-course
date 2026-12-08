@@ -136,7 +136,7 @@ rust-version = "1.56"
 
 该字段将影响项目中的所有 `Cargo Target` 和包，前者包含测试用例、benchmark、可执行文件、示例等。
 
-## description
+### description
 
 该字段是项目的简介，`crates.io` 会在项目首页使用该字段包含的内容，**不支持 `Markdown` 格式**。
 
@@ -148,7 +148,7 @@ description = "A short description of my package"
 
 > 注意: 若发布 `crates.io` ，则该字段是必须的
 
-## documentation
+### documentation
 
 该字段用于说明项目文档的地址，若没有设置，`crates.io` 会自动链接到 `docs.rs` 上的相应页面。
 
