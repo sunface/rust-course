@@ -187,7 +187,7 @@ compile_error!("feature \"foo\" and feature \"bar\" cannot be enabled at the sam
 
 #### 检视已解析的 features
 
-在复杂的依赖图中，如果想要了解不同的 features 是如何被多个包多启用的，这是相当困难的。好在 `cargo tree` 命令提供了几个选项可以帮组我们更好的检视哪些 features 被启用了:
+在复杂的依赖图中，如果想要了解不同的 features 是如何被多个包多启用的，这是相当困难的。好在 `cargo tree` 命令提供了几个选项可以帮助我们更好的检视哪些 features 被启用了:
 
 `cargo tree -e features` ，该命令以依赖图的方式来展示已启用的 features，包含了每个依赖包所启用的特性：
 
